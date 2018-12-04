@@ -50,3 +50,11 @@ On Success: 200
              }>"
 }
 ```
+
+On Failure: 
+
+```
+{
+    "err": "error msg"
+}
+```
