@@ -1,0 +1,52 @@
+## **SPIN:**
+
+Spin the slot machine and find the winnings.
+
+### Request
+```
+POST /api/machines/:machine/spins
+```
+```
+:machine - 'atkins-diet'
+```
+
+##### JWT 
+```
+{
+  "uid": "<userid>",
+  "chips": 100,
+  "bet": 5
+}
+```
+
+### Example 
+```
+curl "http://localhost:7070/api/machines/atkins-diet/spins" -d 'JWT Token'
+```
+        
+
+### Response
+
+On Success: 200
+
+```
+{
+    "total": 0, // total win
+    "spins": [ 
+        {
+            "type": "main", // can be main or free spins
+            "total": 0,     // winning in spin
+            "stops": [      // real stops
+                13,
+                18,
+                9
+            ]
+        }
+    ],
+    "jwt": "<{ // JWT String
+	       uid: “userid”,
+	       chips: 0,
+	       bet: 5
+             }>"
+}
+```
