@@ -31,11 +31,11 @@ On Success: 200
 
 ```
 {
-    "total": 0, // total win
+    "total": 200, // total win
     "spins": [ 
         {
             "type": "main", // can be main or free spins
-            "total": 0,     // winning in spin
+            "total": 200,     // winning in spin
             "stops": [      // real stops
                 13,
                 18,
