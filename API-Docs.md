@@ -41,6 +41,13 @@ On Success: 200
                 18,
                 9
             ]
+            "lines": [{
+ 		"index": 1, - number of the line
+  		"symbol": 3, - paid symbol, can be code or index
+  		"count": 3, - number of symbols paid
+  		"payout": 200 - payout
+		},
+            ]
         }
     ],
     "jwt": "<{ // JWT String
